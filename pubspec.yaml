@@ -1,0 +1,41 @@
+name: trivialm_app
+description: Trivia del Libro de Mormón — aplicación móvil con preguntas por niveles.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Persistencia local (records de puntajes y sesión)
+  shared_preferences: ^2.2.3
+
+  # Login con cuenta Google (Gmail)
+  google_sign_in: ^6.2.1
+
+  # Abrir URLs (botones "Otras Aplicaciones SUD")
+  url_launcher: ^6.3.0
+
+  # Comparación de modelos
+  equatable: ^2.0.5
+
+  # Formato de fechas en records
+  intl: ^0.20.2
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/quizlm/
